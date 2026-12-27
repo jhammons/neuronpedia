@@ -1800,3 +1800,4 @@ model Vector {
   @@index([modelId, visibility])
   @@index([creatorId])
 }
+// demo: schema-only change to prove the pairing gate fires (no migration shipped)
